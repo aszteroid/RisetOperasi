@@ -1,0 +1,29 @@
+decision_variable,census_block_group,city,isp,regular_price_usd_month,regular_price_idr_month,usd_idr_rate,exchange_rate_date,download_mbps,source_fields,source_observations
+x1,517600206002,Richmond,Verizon,59.99,1102616,18380,2026-12-08,310.07,broadband_facts:bbfl_price3/bbfl_down3,3
+x2,517600206002,Richmond,Verizon,84.99,1562116,18380,2026-12-08,517.03,broadband_facts:bbfl_price2/bbfl_down2,3
+x3,517600206002,Richmond,Verizon,99.99,1837816,18380,2026-12-08,938.62,broadband_facts:bbfl_price1/bbfl_down1,3
+x4,517600206002,Richmond,Verizon FWA,24.99,459316,18380,2026-12-08,300,broadband_facts:bbfl_price1/bbfl_down1,1
+x5,517600206002,Richmond,Verizon FWA,34.99,643116,18380,2026-12-08,300,broadband_facts:bbfl_price1/bbfl_down1,5
+x6,517600206002,Richmond,Verizon FWA,35,643300,18380,2026-12-08,100,broadband_facts:bbfl_price3/bbfl_down3,4
+x7,517600206002,Richmond,Verizon FWA,35,643300,18380,2026-12-08,300,broadband_facts:bbfl_price3/bbfl_down3,3
+x8,517600206002,Richmond,Verizon FWA,45,827100,18380,2026-12-08,150,broadband_facts:bbfl_price2/bbfl_down2,4
+x9,517600206002,Richmond,Verizon FWA,45,827100,18380,2026-12-08,500,broadband_facts:bbfl_price2/bbfl_down2,3
+x10,517600206002,Richmond,Verizon FWA,49.99,918816,18380,2026-12-08,500,broadband_facts:bbfl_price2/bbfl_down2,1
+x11,517600206002,Richmond,Verizon FWA,59.99,1102616,18380,2026-12-08,310.07,broadband_facts:bbfl_price6/bbfl_down6,6
+x12,517600206002,Richmond,Verizon FWA,59.99,1102616,18380,2026-12-08,500,broadband_facts:bbfl_price2/bbfl_down2,5
+x13,517600206002,Richmond,Verizon FWA,59.99,1102616,18380,2026-12-08,1000,broadband_facts:bbfl_price3/bbfl_down3,1
+x14,517600206002,Richmond,Verizon FWA,60,1102800,18380,2026-12-08,100,broadband_facts:bbfl_price6/bbfl_down6,4
+x15,517600206002,Richmond,Verizon FWA,60,1102800,18380,2026-12-08,300,broadband_facts:bbfl_price1/bbfl_down1; broadband_facts:bbfl_price6/bbfl_down6,7
+x16,517600206002,Richmond,Verizon FWA,60,1102800,18380,2026-12-08,1000,broadband_facts:bbfl_price1/bbfl_down1,3
+x17,517600206002,Richmond,Verizon FWA,70,1286600,18380,2026-12-08,150,broadband_facts:bbfl_price5/bbfl_down5,4
+x18,517600206002,Richmond,Verizon FWA,70,1286600,18380,2026-12-08,500,broadband_facts:bbfl_price5/bbfl_down5,3
+x19,517600206002,Richmond,Verizon FWA,74.99,1378316,18380,2026-12-08,1000,broadband_facts:bbfl_price3/bbfl_down3,5
+x20,517600206002,Richmond,Verizon FWA,84.99,1562116,18380,2026-12-08,517.03,broadband_facts:bbfl_price5/bbfl_down5,6
+x21,517600206002,Richmond,Verizon FWA,85,1562300,18380,2026-12-08,300,broadband_facts:bbfl_price4/bbfl_down4,4
+x22,517600206002,Richmond,Verizon FWA,85,1562300,18380,2026-12-08,1000,broadband_facts:bbfl_price4/bbfl_down4,3
+x23,517600206002,Richmond,Verizon FWA,99.99,1837816,18380,2026-12-08,938.62,broadband_facts:bbfl_price4/bbfl_down4,6
+x24,517600206002,Richmond,Xfinity,80,1470400,18380,2026-12-08,300,package_listing:non_discounted_price1/down1,25
+x25,517600206002,Richmond,Xfinity,95,1746100,18380,2026-12-08,500,package_listing:non_discounted_price2/down2,25
+x26,517600206002,Richmond,Xfinity,110,2021800,18380,2026-12-08,1000,package_listing:non_discounted_price3/down3,25
+x27,517600206002,Richmond,Xfinity,140,2573200,18380,2026-12-08,1200,package_listing:non_discounted_price4/down4,1
+x28,517600206002,Richmond,Xfinity,140,2573200,18380,2026-12-08,2000,package_listing:non_discounted_price4/down4,24
