@@ -20,7 +20,7 @@ from simplex_methode import buat_visualisasi, fmt
 st.set_page_config(page_title="Optimasi Paket Internet", layout="wide")
 st.title("Optimasi Pemilihan Paket Internet Berdasarkan Harga dan Kecepatan Unduh "
          "Menggunakan Metode Simplex dan Branch and Bound")
-st.caption("Riset Operasi | Acuan: Budianti dkk. (2020), J. Ris. & Ap. Mat. 4(2); Genda (2021), IEICE Commun. Express 10(6)")
+st.caption("Projek Riset Operasi 2026| Kelompok 8 Kelas B")
 
 
 @st.cache_data(show_spinner="Menjalankan evaluasi kinerja...")
