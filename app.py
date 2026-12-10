@@ -21,8 +21,8 @@ st.set_page_config(page_title="Optimasi Paket Internet", layout="wide")
 st.title("Optimasi Pemilihan Paket Internet Berdasarkan Harga dan Kecepatan Unduh "
          "Menggunakan Metode Simplex dan Branch and Bound")
 st.caption("Projek Riset Operasi 2026 | Kelompok 8 Kelas B")
-st.caption("L0124005 - Ayu Saniatus Sholihah | L0124041 - Ardina Vidya Suryaningtyas | L0124075 - Sanny Tazkiyah Fastabiqul Husna | L0124089 - Az Zahra Sam Putri")
-
+st.caption("L0124005 - Ayu Saniatus Sholihah | L0124041 - Ardina Vidya Suryaningtyas")
+st.caption("L0124075 - Sanny Tazkiyah Fastabiqul Husna | L0124089 - Az Zahra Sam Putri")
 
 @st.cache_data(show_spinner="Menjalankan evaluasi kinerja...")
 def evaluasi_cache(_paket, _lolos, kunci, N):
