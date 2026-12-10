@@ -29,3 +29,8 @@ Rupiah (kurs Rp 18.380/USD, 8 Des 2026) serta kecepatan unduh (Mbps). Dipakai ol
   benchmark optimal (enumerasi + SciPy milp) dan baseline cepat (greedy rasio Mbps/harga, padanan KSP)
   pada 1.000 skenario anggaran acak. Ukuran: % solusi optimal, gap terhadap optimal, waktu per keputusan,
   dan rasio ketidakoptimalan kumulatif P(k) (Persamaan 1 paper).
+
+## Halaman "Coba Sendiri"
+`pages/2_Coba_Sendiri.py` (muncul otomatis di menu samping saat `streamlit run app.py`): pengguna memasukkan
+paket riil (nama, harga, kecepatan) dan anggaran, lalu diproses dengan pipeline yang sama
+(seleksi dominan -> simpleks -> Branch and Bound -> sensitivitas). Halaman utama (`app.py`) tetap untuk analisis dataset.

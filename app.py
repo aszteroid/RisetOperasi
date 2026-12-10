@@ -1,19 +1,10 @@
 """
 Aplikasi Streamlit - Optimasi Pemilihan Paket Internet (Simpleks + Branch and Bound)
-Jalankan:  streamlit run app.py   (atau: python app.py)
+Jalankan:  streamlit run app.py
 """
 import io
 import os
 import tempfile
-
-import sys
-
-# Jika dijalankan dengan "python app.py", jalankan ulang lewat Streamlit secara otomatis
-if __name__ == "__main__":
-    from streamlit import runtime
-    if not runtime.exists():
-        import subprocess
-        sys.exit(subprocess.call([sys.executable, "-m", "streamlit", "run", __file__, *sys.argv[1:]]))
 
 import matplotlib
 
