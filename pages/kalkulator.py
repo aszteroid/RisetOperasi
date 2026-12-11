@@ -22,8 +22,8 @@ import kendala_bbfl as kb  # noqa: E402
 import validasi_paper as vp  # noqa: E402
 from simplex_methode import buat_visualisasi, fmt  # noqa: E402
 
-st.set_page_config(page_title="Coba Sendiri - Optimasi Paket Internet", layout="wide")
-st.title("Coba Sendiri: Bandingkan Paket Internet dengan Data Anda")
+st.set_page_config(page_title="Simulasi Optimasi Paket Internet", layout="wide")
+st.title("Bandingkan Paket Internet dengan Data Anda")
 st.caption("Masukkan paket yang ingin dibandingkan (misalnya A, B, C) dan anggaran bulanan. "
            "Model dan solver sama dengan halaman utama: simpleks + Branch and Bound, "
            "tetapi datanya dari Anda, bukan dari dataset.")
